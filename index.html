@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>우사기 파닉스 6주</title>
+<meta name="description" content="하루 20분! 노란 토끼와 함께 도장 쾅 찍는 초등 파닉스 6주 체크표">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="우사기 파닉스">
+<meta property="og:title" content="우사기 파닉스 6주 스탬프판">
+<meta property="og:description" content="하루 20분! 노란 토끼와 함께 도장 쾅 찍는 초등 파닉스 6주 체크표">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&amp;display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+  :root {
+    --bg: #fff9e6;
+    --bg-dot: #f7ebbd;
+    --board: #ffffff;
+    --header-bg: #ffcf33;
+    --header-bg-2: #ffb703;
+    --header-ink: #3a2600;
+    --header-sub: #5c3d00;
+    --ink: #2b2112;
+    --muted: #6e5a38;
+    --line: #f1e1b3;
+    --chip-bg: #fff0b8;
+    --chip-ink: #6e4500;
+    --stamp: #e84855;
+    --stamp-bg: #fff1f2;
+    --stamp-border: #fecdd3;
+    --gold: #b45309;
+    --gold-bg: #fef3c7;
+    --done-row: #fff9ee;
+    --routine-bg: #fff7dc;
+    --tab-active-bg: #3a2600;
+    --tab-active-ink: #fff6cf;
+    --shadow: 0 8px 24px rgba(202, 138, 4, 0.16);
+    --cta-bg: #ff6b6b;
+    --cta-ink: #ffffff;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1e1911;
+      --bg-dot: #2b2316;
+      --board: #282117;
+      --header-bg: #eab308;
+      --header-bg-2: #ca8a04;
+      --header-ink: #1f1604;
+      --header-sub: #3b2805;
+      --ink: #fff6e0;
+      --muted: #c9b58e;
+      --line: #403421;
+      --chip-bg: #3d3119;
+      --chip-ink: #fde68a;
+      --stamp: #ff7a85;
+      --stamp-bg: #3a1f24;
+      --stamp-border: #8c2f39;
+      --gold: #fcd34d;
+      --gold-bg: #3d2d0d;
+      --done-row: #31251c;
+      --routine-bg: #32291a;
+      --tab-active-bg: #fde047;
+      --tab-active-ink: #241902;
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.40);
+      --cta-bg: #ff6b6b;
+      --cta-ink: #1f0909;
+    }
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg);
+    background-image: radial-gradient(var(--bg-dot) 1.5px, transparent 1.5px);
+    background-size: 20px 20px;
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    line-height: 1.45;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 16px 16px calc(32px + env(safe-area-inset-bottom));
+  }
+
+  /* Hero bunny stamp card */
+  .hero {
+    background: linear-gradient(145deg, var(--header-bg), var(--header-bg-2));
+    color: var(--header-ink);
+    border-radius: 26px;
+    padding: 20px 20px 18px;
+    box-shadow: var(--shadow);
+    border: 2px solid rgba(255, 255, 255, 0.55);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .hero-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .bunny-mascot {
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    transform-origin: bottom center;
+    animation: bunnyIdle 2.6s ease-in-out infinite;
+  }
+
+  .bunny-mascot.hop {
+    animation: bunnyHop 0.45s cubic-bezier(.22, 1.4, .36, 1);
+  }
+
+  @keyframes bunnyIdle {
+    0%, 100% { transform: translateY(0) rotate(-2deg); }
+    50% { transform: translateY(-4px) rotate(2deg); }
+  }
+
+  @keyframes bunnyHop {
+    0% { transform: scale(1) translateY(0); }
+    35% { transform: scale(1.08, 0.92) translateY(2px); }
+    65% { transform: scale(0.95, 1.08) translateY(-10px) rotate(-6deg); }
+    100% { transform: scale(1) translateY(0); }
+  }
+
+  h1 {
+    margin: 0;
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    line-height: 1.18;
+    color: var(--header-ink);
+  }
+
+  .subtitle {
+    margin: 4px 0 0;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--header-sub);
+  }
+
+  .count-pill {
+    flex-shrink: 0;
+    background: rgba(255, 255, 255, 0.72);
+    border: 2px solid #fff;
+    border-radius: 18px;
+    padding: 8px 12px;
+    text-align: center;
+    min-width: 74px;
+    color: #3a2600;
+  }
+
+  .count-num {
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 22px;
+    line-height: 1.05;
+  }
+
+  .count-label {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #6e4500;
+    margin-top: 2px;
+  }
+
+  .cheer-bubble {
+    margin-top: 14px;
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.85);
+    color: #422800;
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 14.5px;
+    padding: 6px 13px;
+    border-radius: 999px;
+  }
+
+  .progress-track {
+    margin-top: 12px;
+    height: 13px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.55);
+    overflow: hidden;
+    border: 1.5px solid rgba(255, 255, 255, 0.85);
+  }
+
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #ff6b6b, #ff9f1c);
+    transition: width 0.35s cubic-bezier(.22, 1, .36, 1);
+  }
+
+  .hero-meta {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--header-sub);
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Routine bar */
+  .routine {
+    margin-top: 14px;
+    background: var(--board);
+    border: 1.5px solid var(--line);
+    border-radius: 20px;
+    padding: 13px 14px;
+  }
+
+  .routine-title {
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 15.5px;
+    margin: 0 0 8px;
+    color: var(--ink);
+  }
+
+  .routine-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .routine-step {
+    background: var(--routine-bg);
+    border-radius: 14px;
+    padding: 9px 8px;
+    font-size: 12.5px;
+    color: var(--ink);
+    text-align: center;
+  }
+
+  .routine-step strong {
+    display: block;
+    font-size: 12px;
+    color: var(--gold);
+    margin-bottom: 2px;
+  }
+
+  /* Week tabs */
+  .tabs-wrap {
+    margin-top: 16px;
+    min-width: 0;
+  }
+
+  .tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 2px 2px 6px;
+    scrollbar-width: none;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+
+  .tab {
+    flex-shrink: 0;
+    min-height: 44px;
+    padding: 0 15px;
+    border-radius: 999px;
+    border: 1.5px solid var(--line);
+    background: var(--board);
+    color: var(--muted);
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.12s ease, background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+
+  .tab:active { transform: scale(0.95); }
+  .tab.active {
+    background: var(--tab-active-bg);
+    border-color: var(--tab-active-bg);
+    color: var(--tab-active-ink);
+  }
+
+  /* Week section cards */
+  .weeks {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .week-card {
+    background: var(--board);
+    border: 1.5px solid var(--line);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(180, 120, 10, 0.06);
+  }
+
+  .week-head {
+    padding: 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .week-title {
+    margin: 0;
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 19px;
+    font-weight: 400;
+  }
+
+  .week-sub {
+    margin: 2px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .week-badge {
+    flex-shrink: 0;
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 14px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: var(--chip-bg);
+    color: var(--chip-ink);
+  }
+
+  .week-badge.complete {
+    background: #ffe066;
+    color: #3a2600;
+  }
+
+  /* Day stamp row */
+  .day-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .day-btn {
+    width: 100%;
+    min-height: 66px;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-align: left;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.16s ease, transform 0.1s ease;
+  }
+
+  .day-list .day-btn:last-child { border-bottom: 0; }
+  .day-btn:active { transform: scale(0.985); }
+  .day-btn.done { background: var(--done-row); }
+
+  .stamp-slot {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    border: 2px dashed var(--line);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 15px;
+    color: var(--muted);
+    transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+  }
+
+  .day-btn.done .stamp-slot {
+    border: 2.5px solid var(--stamp);
+    background: #ffe875;
+    color: #3a2600;
+    transform: rotate(-10deg);
+    animation: stampPop 0.3s cubic-bezier(.22, 1.45, .36, 1);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .day-btn.done .stamp-slot {
+      background: #facc15;
+      color: #1f1604;
+    }
+  }
+
+  @keyframes stampPop {
+    0% { transform: scale(1.42) rotate(-24deg); opacity: 0.5; }
+    100% { transform: scale(1) rotate(-10deg); opacity: 1; }
+  }
+
+  .stamp-slot svg {
+    width: 30px;
+    height: 30px;
+    display: none;
+  }
+
+  .day-btn.done .stamp-slot svg { display: block; }
+  .day-btn.done .stamp-num { display: none; }
+
+  .day-text {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .day-title {
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .day-btn.done .day-title {
+    color: var(--stamp);
+  }
+
+  .day-detail {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  .day-tag {
+    flex-shrink: 0;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--muted);
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: var(--routine-bg);
+  }
+
+  .day-btn.done .day-tag {
+    background: var(--stamp-bg);
+    color: var(--stamp);
+  }
+
+  /* Celebration banner */
+  .finish-banner {
+    display: none;
+    margin-top: 16px;
+    background: var(--gold-bg);
+    border: 2.5px solid #ffb703;
+    border-radius: 22px;
+    padding: 20px 18px;
+    text-align: center;
+  }
+  .finish-banner.show { display: block; }
+
+  .finish-banner h2 {
+    margin: 0;
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 24px;
+    color: var(--gold);
+    font-weight: 400;
+  }
+
+  .finish-banner p {
+    margin: 8px 0 14px;
+    font-size: 14px;
+    color: var(--ink);
+  }
+
+  .cta-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--cta-bg);
+    color: var(--cta-ink);
+    text-decoration: none;
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  /* Footer */
+  .footer {
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-note {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin: 0;
+  }
+
+  .reset-btn {
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 999px;
+    border: 1.5px solid var(--line);
+    background: var(--board);
+    color: var(--muted);
+    font-size: 13.5px;
+    font-family: inherit;
+    cursor: pointer;
+  }
+
+  .confirm-bar {
+    display: none;
+    gap: 8px;
+    align-items: center;
+    background: var(--board);
+    border: 1.5px solid var(--stamp-border);
+    padding: 8px 12px;
+    border-radius: 14px;
+    font-size: 13px;
+  }
+  .confirm-bar.show { display: flex; }
+
+  .confirm-yes {
+    min-height: 36px;
+    padding: 0 12px;
+    border-radius: 8px;
+    border: 0;
+    background: var(--stamp);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .confirm-no {
+    min-height: 36px;
+    padding: 0 12px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(20px + env(safe-area-inset-bottom));
+    transform: translate(-50%, 16px);
+    background: #3a2600;
+    color: #ffe875;
+    padding: 10px 20px;
+    border-radius: 999px;
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 15.5px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 20;
+    white-space: nowrap;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.22);
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+
+  @media (min-width: 640px) {
+    .wrap { padding: 24px 20px calc(40px + env(safe-area-inset-bottom)); }
+    .hero { padding: 24px 26px 22px; }
+    h1 { font-size: 29px; }
+    .bunny-mascot { width: 72px; height: 72px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-top">
+      <div class="hero-brand">
+        <!-- Original cute yellow bunny mascot SVG -->
+        <svg class="bunny-mascot" id="bunnyMascot" viewBox="0 0 80 80" aria-hidden="true">
+          <ellipse cx="29" cy="22" rx="8.5" ry="18" transform="rotate(-10 29 22)" fill="#fff8d6" stroke="#3a2600" stroke-width="3"/>
+          <ellipse cx="29" cy="23" rx="4.2" ry="11" transform="rotate(-10 29 23)" fill="#ffb3ba"/>
+          <ellipse cx="51" cy="21" rx="8.5" ry="18" transform="rotate(10 51 21)" fill="#fff8d6" stroke="#3a2600" stroke-width="3"/>
+          <ellipse cx="51" cy="22" rx="4.2" ry="11" transform="rotate(10 51 22)" fill="#ffb3ba"/>
+          <ellipse cx="40" cy="52" rx="26" ry="22" fill="#fff8d6" stroke="#3a2600" stroke-width="3"/>
+          <circle cx="29" cy="50" r="3.4" fill="#3a2600"/>
+          <circle cx="51" cy="50" r="3.4" fill="#3a2600"/>
+          <circle cx="27.8" cy="48.8" r="1.1" fill="#fff"/>
+          <circle cx="49.8" cy="48.8" r="1.1" fill="#fff"/>
+          <ellipse cx="22" cy="56" rx="5" ry="3.2" fill="#ff9aa2" opacity="0.8"/>
+          <ellipse cx="58" cy="56" rx="5" ry="3.2" fill="#ff9aa2" opacity="0.8"/>
+          <path d="M35 55 Q40 60 45 55" fill="none" stroke="#3a2600" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M38 52 L40 54.5 L42 52" fill="#ff8fab"/>
+        </svg>
+        <div>
+          <h1>우사기 파닉스 6주</h1>
+          <p class="subtitle">『초등 필수 파닉스 무작정 따라하기』 · 하루 20분</p>
+        </div>
+      </div>
+      <div class="count-pill" aria-live="polite">
+        <div class="count-num" id="countNum">0/30</div>
+        <div class="count-label" id="countPct">0% 완료</div>
+      </div>
+    </div>
+    <div class="cheer-bubble" id="cheerBubble">야하! 오늘도 20분 가볍게 찍어 볼까?</div>
+    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0" id="progressBar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="hero-meta">
+      <span id="nextHint">동그라미를 누르면 토끼 도장이 쾅!</span>
+      <span id="weekDoneMeta">주차 완주 0/6</span>
+    </div>
+  </header>
+
+  <section class="routine" aria-label="매일 3단계 루틴">
+    <p class="routine-title">매일 3단계 루틴 (총 20분)</p>
+    <div class="routine-steps">
+      <div class="routine-step"><strong>1단계 · 5분</strong>MP3 듣고 따라 읽기</div>
+      <div class="routine-step"><strong>2단계 · 10분</strong>오늘 유닛 풀기</div>
+      <div class="routine-step"><strong>3단계 · 5분</strong>큰 소리로 다시 읽기</div>
+    </div>
+  </section>
+
+  <div class="tabs-wrap">
+    <div class="tabs" id="tabs" role="tablist" aria-label="주차 선택"></div>
+  </div>
+
+  <main class="weeks" id="weeks"></main>
+
+  <section class="finish-banner" id="finishBanner">
+    <h2>우라! 30일 완주 대성공!</h2>
+    <p>이제 2단계 리더스북(Elephant &amp; Piggie)이랑 EBS 구독권(0원) 『초등 필수 영단어 LEVEL1』으로 출동해요!</p>
+    <p>피클 앱으로 돌아와서 2단계 스탬프판 부탁해 주세요!</p>
+    <button type="button" class="cta-link" id="finishCta">피클에서 2단계 스탬프판 받기</button>
+  </section>
+
+  <footer class="footer">
+    <p class="footer-note">도장을 다시 누르면 취소돼요 · 체크 기록은 자동 저장됩니다</p>
+    <button type="button" class="reset-btn" id="resetBtn">전체 도장 초기화</button>
+    <div class="confirm-bar" id="confirmBar">
+      <span>모든 도장을 지울까요?</span>
+      <button type="button" class="confirm-yes" id="confirmYes">지우기</button>
+      <button type="button" class="confirm-no" id="confirmNo">취소</button>
+    </div>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var WEEKS = [
+    {
+      num: 1,
+      title: "1주차 · 알파벳 점검 + 단모음 시작",
+      sub: "Part 1 아는 건 훅 넘기고 단모음 a, e까지",
+      days: [
+        { id: "d01", label: "Day 1", title: "Part 1 · A~I 빠른 점검", detail: "Aa~Ii 중 헷갈리는 소리(b/d, g)만 체크", part: "Part 1" },
+        { id: "d02", label: "Day 2", title: "Part 1 · J~R 빠른 점검", detail: "Jj~Rr 중 헷갈리는 소리(j/l/p/q/r)만 체크", part: "Part 1" },
+        { id: "d03", label: "Day 3", title: "Part 1 · S~Z + Review", detail: "Ss~Zz (v/w/x/y/z) 확인하고 Part 1 끝!", part: "Part 1" },
+        { id: "d04", label: "Day 4", title: "Part 2 · 단모음 a", detail: "소리 붙여서 단어 읽기 연습 (짧은 a)", part: "Part 2" },
+        { id: "d05", label: "Day 5", title: "Part 2 · 단모음 e", detail: "단모음 e 단어 소리 내어 읽기", part: "Part 2" }
+      ]
+    },
+    {
+      num: 2,
+      title: "2주차 · 단모음 완성 + 장모음 시작",
+      sub: "Part 2 끝내고 매직 e(장모음) 들어가기",
+      days: [
+        { id: "d06", label: "Day 6", title: "Part 2 · 단모음 i", detail: "e와 i 소리 차이 구별하며 읽기", part: "Part 2" },
+        { id: "d07", label: "Day 7", title: "Part 2 · 단모음 o", detail: "단모음 o 단어 붙여서 읽기", part: "Part 2" },
+        { id: "d08", label: "Day 8", title: "Part 2 · 단모음 u + Review", detail: "Part 2 단모음 총정리 완료!", part: "Part 2" },
+        { id: "d09", label: "Day 9", title: "Part 3 · 장모음 a", detail: "끝에 e가 오면 길게! (매직 e)", part: "Part 3" },
+        { id: "d10", label: "Day 10", title: "Part 3 · 장모음 i", detail: "단모음 i vs 장모음 i 비교 읽기", part: "Part 3" }
+      ]
+    },
+    {
+      num: 3,
+      title: "3주차 · 장모음 완성 + 이중자음",
+      sub: "Part 3 완주 & 자음 2개 붙어 나는 소리",
+      days: [
+        { id: "d11", label: "Day 11", title: "Part 3 · 장모음 o", detail: "단모음 o vs 장모음 o 비교 읽기", part: "Part 3" },
+        { id: "d12", label: "Day 12", title: "Part 3 · 장모음 u + Review", detail: "Part 3 장모음 총정리 완료!", part: "Part 3" },
+        { id: "d13", label: "Day 13", title: "Part 4 · 이중자음 bl~sl", detail: "bl, cl, fl, gl, pl, sl 부드럽게 연결", part: "Part 4" },
+        { id: "d14", label: "Day 14", title: "Part 4 · 이중자음 br~tr", detail: "br, cr, dr, fr, gr, pr, tr 읽기", part: "Part 4" },
+        { id: "d15", label: "Day 15", title: "Part 4 · 이중자음 sc~sw", detail: "sc, sk, sm, sn, sp, sq, st, sw 읽기", part: "Part 4" }
+      ]
+    },
+    {
+      num: 4,
+      title: "4주차 · 이중자음 완성 + 이중모음 시작",
+      sub: "꼭 외워야 할 ch/sh/th & 첫 이중모음",
+      days: [
+        { id: "d16", label: "Day 16", title: "Part 4 · nd, nt, nk, ng", detail: "단어 끝에서 자주 만나는 자음 조합", part: "Part 4" },
+        { id: "d17", label: "Day 17", title: "Part 4 · ch, ph, sh, th, wh", detail: "핵심 이중자음 + Review 마무리!", part: "Part 4" },
+        { id: "d18", label: "Day 18", title: "Part 5 · 이중모음 ai, ay", detail: "길게 나는 a 소리 단어 읽기", part: "Part 5" },
+        { id: "d19", label: "Day 19", title: "Part 5 · 이중모음 ee, ea", detail: "길게 나는 e 소리 단어 읽기", part: "Part 5" },
+        { id: "d20", label: "Day 20", title: "Part 5 · 이중모음 ie, ei", detail: "ie, ei 소리 규칙 확인하기", part: "Part 5" }
+      ]
+    },
+    {
+      num: 5,
+      title: "5주차 · 이중모음 완성",
+      sub: "모음 2개가 만나 변하는 소리 한 번에 잡기",
+      days: [
+        { id: "d21", label: "Day 21", title: "Part 5 · oa, ow / ou, ow", detail: "오우/아우 두 가지 ow 비교", part: "Part 5" },
+        { id: "d22", label: "Day 22", title: "Part 5 · oi, oy / ui, ue", detail: "입모양 살려서 MP3 따라 읽기", part: "Part 5" },
+        { id: "d23", label: "Day 23", title: "Part 5 · ar, or", detail: "r이 붙은 모음 소리 익히기", part: "Part 5" },
+        { id: "d24", label: "Day 24", title: "Part 5 · er, ir, ur", detail: "비슷한 r 모음 소리 비교하기", part: "Part 5" },
+        { id: "d25", label: "Day 25", title: "Part 5 · oo + Review", detail: "짧은/긴 oo 확인 & Part 5 완주!", part: "Part 5" }
+      ]
+    },
+    {
+      num: 6,
+      title: "6주차 · 예외 규칙·묵음 + 최종 완주",
+      sub: "Part 6 헷갈리는 소리 정복 & 부록 훑기",
+      days: [
+        { id: "d26", label: "Day 26", title: "Part 6 · b/v, f/p, j/z, l/r", detail: "유닛 1~4 · 헷갈리는 자음 짝 비교", part: "Part 6" },
+        { id: "d27", label: "Day 27", title: "Part 6 · 여러 소리 나는 모음", detail: "유닛 5~8 · a, e, o, u 여러 소리", part: "Part 6" },
+        { id: "d28", label: "Day 28", title: "Part 6 · s/x/y/ea/c·g 소리", detail: "유닛 9~13 · 상황별 바뀌는 발음", part: "Part 6" },
+        { id: "d29", label: "Day 29", title: "Part 6 · 혼합자음·묵음·예외", detail: "유닛 14~16 · 소리 안 나는 글자까지", part: "Part 6" },
+        { id: "d30", label: "Day 30", title: "Final Test + 부록 훑기", detail: "사이트워드 120 & 발음기호 읽는 법 완주!", part: "완주" }
+      ]
+    }
+  ];
+
+  var CHEERS = [
+    "야하! 오늘도 20분 가볍게 찍어 볼까?",
+    "우라! 한 걸음씩 쭉쭉 나가는 중!",
+    "이야! 절반까지 벌써 달려왔어요!",
+    "우라라! 이제 파닉스 마스터 직전!"
+  ];
+
+  var STAMP_TOASTS = [
+    "야하! 도장 쾅!",
+    "우라! 오늘도 성공!",
+    "피잉! 멋지게 클리어!",
+    "하! 진짜 잘 읽었어요!"
+  ];
+
+  var KEY_PREFIX = "phonics_";
+  var TAB_KEY = "phonics_active_tab";
+  var TOTAL = 30;
+  var activeTab = "all";
+  try { activeTab = sessionStorage.getItem(TAB_KEY) || "all"; } catch (e) {}
+
+  var tabsEl = document.getElementById("tabs");
+  var weeksEl = document.getElementById("weeks");
+  var countNumEl = document.getElementById("countNum");
+  var countPctEl = document.getElementById("countPct");
+  var cheerBubbleEl = document.getElementById("cheerBubble");
+  var bunnyMascotEl = document.getElementById("bunnyMascot");
+  var progressFillEl = document.getElementById("progressFill");
+  var progressBarEl = document.getElementById("progressBar");
+  var weekDoneMetaEl = document.getElementById("weekDoneMeta");
+  var nextHintEl = document.getElementById("nextHint");
+  var finishBannerEl = document.getElementById("finishBanner");
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+
+  function isDone(id) {
+    try { return localStorage.getItem(KEY_PREFIX + id) === "1"; }
+    catch (e) { return false; }
+  }
+
+  function setDone(id, val) {
+    try {
+      if (val) localStorage.setItem(KEY_PREFIX + id, "1");
+      else localStorage.removeItem(KEY_PREFIX + id);
+    } catch (e) {}
+  }
+
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove("show");
+    }, 1800);
+  }
+
+  function hopBunny() {
+    bunnyMascotEl.classList.remove("hop");
+    void bunnyMascotEl.offsetWidth;
+    bunnyMascotEl.classList.add("hop");
+    setTimeout(function () {
+      bunnyMascotEl.classList.remove("hop");
+    }, 480);
+  }
+
+  function renderTabs() {
+    tabsEl.innerHTML = "";
+    var items = [{ key: "all", label: "전체" }];
+    WEEKS.forEach(function (w) {
+      items.push({ key: String(w.num), label: w.num + "주차" });
+    });
+    items.forEach(function (item) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "tab" + (activeTab === item.key ? " active" : "");
+      btn.setAttribute("role", "tab");
+      btn.setAttribute("aria-selected", activeTab === item.key ? "true" : "false");
+      btn.textContent = item.label;
+      btn.addEventListener("click", function () {
+        activeTab = item.key;
+        try { sessionStorage.setItem(TAB_KEY, activeTab); } catch (e) {}
+        renderTabs();
+        renderWeeks();
+      });
+      tabsEl.appendChild(btn);
+    });
+  }
+
+  function bunnyStampSvg() {
+    return '<svg viewBox="0 0 36 36" aria-hidden="true">' +
+      '<ellipse cx="13" cy="10" rx="3.4" ry="7" transform="rotate(-10 13 10)" fill="#fff8d6" stroke="#3a2600" stroke-width="1.8"/>' +
+      '<ellipse cx="23" cy="10" rx="3.4" ry="7" transform="rotate(10 23 10)" fill="#fff8d6" stroke="#3a2600" stroke-width="1.8"/>' +
+      '<ellipse cx="18" cy="22" rx="10.5" ry="9" fill="#fff8d6" stroke="#3a2600" stroke-width="1.8"/>' +
+      '<circle cx="14" cy="21" r="1.4" fill="#3a2600"/>' +
+      '<circle cx="22" cy="21" r="1.4" fill="#3a2600"/>' +
+      '<ellipse cx="11.2" cy="24" rx="2" ry="1.2" fill="#ff8fab"/>' +
+      '<ellipse cx="24.8" cy="24" rx="2" ry="1.2" fill="#ff8fab"/>' +
+      '<path d="M15.8 23.8 Q18 26 20.2 23.8" fill="none" stroke="#3a2600" stroke-width="1.5" stroke-linecap="round"/>' +
+    '</svg>';
+  }
+
+  function updateSummary() {
+    var totalDone = 0;
+    var weeksDone = 0;
+    var firstUndone = null;
+
+    WEEKS.forEach(function (w) {
+      var wd = 0;
+      w.days.forEach(function (d) {
+        if (isDone(d.id)) {
+          totalDone++;
+          wd++;
+        } else if (!firstUndone) {
+          firstUndone = d.label + " · " + d.title;
+        }
+      });
+      if (wd === w.days.length) weeksDone++;
+    });
+
+    var pct = Math.round((totalDone / TOTAL) * 100);
+    countNumEl.textContent = totalDone + "/" + TOTAL;
+    countPctEl.textContent = pct + "% 완료";
+    progressFillEl.style.width = pct + "%";
+    progressBarEl.setAttribute("aria-valuenow", String(totalDone));
+    weekDoneMetaEl.textContent = "주차 완주 " + weeksDone + "/6";
+
+    if (totalDone === TOTAL) {
+      cheerBubbleEl.textContent = "우라!! 30일 전부 완주!! 최고예요!";
+      nextHintEl.textContent = "토끼 도장 30개 전부 모았어요!";
+      finishBannerEl.classList.add("show");
+    } else {
+      var idx = totalDone === 0 ? 0 : totalDone < 10 ? 1 : totalDone < 22 ? 2 : 3;
+      cheerBubbleEl.textContent = CHEERS[idx];
+      nextHintEl.textContent = "다음 목표: " + firstUndone;
+      finishBannerEl.classList.remove("show");
+    }
+  }
+
+  function renderWeeks() {
+    weeksEl.innerHTML = "";
+    WEEKS.forEach(function (w) {
+      if (activeTab !== "all" && String(w.num) !== activeTab) return;
+
+      var wd = w.days.filter(function (d) { return isDone(d.id); }).length;
+      var card = document.createElement("section");
+      card.className = "week-card";
+
+      var head = document.createElement("div");
+      head.className = "week-head";
+      head.innerHTML =
+        '<div><h2 class="week-title">' + w.title + '</h2><p class="week-sub">' + w.sub + '</p></div>' +
+        '<span class="week-badge' + (wd === w.days.length ? " complete" : "") + '">' +
+        (wd === w.days.length ? "우라! 완주" : wd + "/" + w.days.length) + '</span>';
+      card.appendChild(head);
+
+      var list = document.createElement("div");
+      list.className = "day-list";
+
+      w.days.forEach(function (d, idx) {
+        var done = isDone(d.id);
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "day-btn" + (done ? " done" : "");
+        btn.setAttribute("aria-pressed", done ? "true" : "false");
+        btn.innerHTML =
+          '<span class="stamp-slot">' +
+            '<span class="stamp-num">' + d.label.replace("Day ", "") + '</span>' +
+            bunnyStampSvg() +
+          '</span>' +
+          '<span class="day-text">' +
+            '<span class="day-title" style="display:block">' + d.title + '</span>' +
+            '<span class="day-detail" style="display:block">' + d.detail + '</span>' +
+          '</span>' +
+          '<span class="day-tag">' + (done ? "야하!" : d.part) + '</span>';
+
+        btn.addEventListener("click", function () {
+          var next = !isDone(d.id);
+          setDone(d.id, next);
+          renderWeeks();
+          updateSummary();
+          if (next) {
+            hopBunny();
+            var nowWd = w.days.filter(function (x) { return isDone(x.id); }).length;
+            if (nowWd === w.days.length) {
+              showToast("우라! " + w.num + "주차 토끼 도장 5개 완성!");
+            } else {
+              var msg = STAMP_TOASTS[idx % STAMP_TOASTS.length];
+              showToast(d.label + " · " + msg);
+            }
+          }
+        });
+
+        list.appendChild(btn);
+      });
+
+      card.appendChild(list);
+      weeksEl.appendChild(card);
+    });
+  }
+
+  // Inline reset confirmation bar
+  var resetBtn = document.getElementById("resetBtn");
+  var confirmBar = document.getElementById("confirmBar");
+  var confirmYes = document.getElementById("confirmYes");
+  var confirmNo = document.getElementById("confirmNo");
+
+  var finishCta = document.getElementById("finishCta");
+  if (finishCta) {
+    finishCta.addEventListener("click", function () {
+      hopBunny();
+      showToast("우라! 이제 피클 앱에서 2단계 스탬프판을 받아 보세요!");
+    });
+  }
+
+  resetBtn.addEventListener("click", function () {
+    confirmBar.classList.add("show");
+  });
+  confirmNo.addEventListener("click", function () {
+    confirmBar.classList.remove("show");
+  });
+  confirmYes.addEventListener("click", function () {
+    WEEKS.forEach(function (w) {
+      w.days.forEach(function (d) { setDone(d.id, false); });
+    });
+    confirmBar.classList.remove("show");
+    renderWeeks();
+    updateSummary();
+    showToast("도장을 모두 초기화했어요");
+  });
+
+  renderTabs();
+  renderWeeks();
+  updateSummary();
+})();
+</script>
+</body>
+</html>
